@@ -1,7 +1,13 @@
 
 #About
+
 In essence this board is as if a Genuino/Arduino Uno with a 10MHz crystal.
 It installs an optiboot boot-loader for 10MHz crystal speed with default serial parameters preset at 115200 bps baud rate (8N1). This package also installs the default arduino core files so the board programming-wise is as similar to Uno bard as possible. Therefore all sketches created for Arduino/Genuino UNO shall work with this board definition by default.
+
+#Genesis
+This board definition was originally compiled to support an SMD based Geiger Counter (Radiometer) board by Impexeris - an eBay user with eBay listings at this address:  <http://www.ebay.com/sch/impexeris/m.html?_nkw=&_armrs=1&_ipg=&_from=>. The link of the blog of the user is <http://arduino-geiger-pcb.blogspot.com>
+ 
+As mentioned just above however, this board definition can be used with any Genuino/Arduino-like boards clocked by 10MHz crystal.
 
 note:
 The Arduino millis() function works at 10MHz without an error[1] however delay() function shall have a minuscule discrepancy and should be used with that fact in mind.
