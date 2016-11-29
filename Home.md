@@ -4,7 +4,7 @@ In essence this board is as if a Genuino/Arduino Uno with a 10MHz crystal.
 It installs an optiboot boot-loader for 10MHz crystal speed with default serial parameters preset at 115200 bps baud rate (8N1). This package also installs the default arduino core files so the board programming-wise is as similar to Uno bard as possible. Therefore all sketches created for Arduino/Genuino UNO shall work with this board definition by default.
 
 note:
-The Arduino millis() function works at 10MHz without and error [1] however delay() function shall have a minuscule discrepancy and should be used with that fact in mind.
+The Arduino millis() function works at 10MHz without an error[1] however delay() function shall have a minuscule discrepancy and should be used with that fact in mind.
 It is absolutely fine to use delay() for pauses, flashing leds etc. (which is actually the most popular use of the delay() function) where several milliseconds-a-second discrepancy is negligible and therefore insignificant. But when exact timing is required millis() should be used instead.
 
 #Installing the board definition
