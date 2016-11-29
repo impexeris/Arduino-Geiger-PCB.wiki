@@ -11,7 +11,7 @@ As mentioned just above however, this board definition can be used with any Genu
 
 #Use of millis() and delay() functions
 
-The Arduino millis() function works at 10MHz without an error[1] however delay() function shall have a minuscule discrepancy and should be used with that fact in mind.
+The Arduino millis() function works at 10MHz without an error[1]. Delay() function shall have a minuscule discrepancy and should be used with that fact in mind.
 It is absolutely fine to use delay() for pauses, flashing leds etc. (which is actually the most popular use of the delay() function) where several milliseconds-a-second discrepancy is negligible and therefore insignificant. But when exact timing is required millis() should be used instead.
 
 #Installing the board definition
