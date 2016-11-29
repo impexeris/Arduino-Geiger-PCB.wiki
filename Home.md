@@ -34,7 +34,7 @@ https://raw.githubusercontent.com/impexeris/Arduino-Geiger-PCB/10MHZATMEGA328SMD
 
 ![Go to Arduino IDE Preferences](http://i67.tinypic.com/e1b1o6.jpg)
 
-![Fill in the link to the Additional Boards Manager URLs field](http://i67.tinypic.com/e1b1o6.jpg)
+![Fill in the link to the Additional Boards Manager URLs field](http://i68.tinypic.com/okbo9f.jpg)
 
 The link to be entered is:
 https://raw.githubusercontent.com/impexeris/Arduino-Geiger-PCB/10MHZATMEGA328SMD/package_impexeris_AGP_index.json
