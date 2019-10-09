@@ -27,34 +27,34 @@ Starting from Arduino IDE v1.6.4 a board manager has been introduced, which make
 The link to be entered is:
 https://raw.githubusercontent.com/impexeris/Arduino-Geiger-PCB/10MHZATMEGA328SMD/package_impexeris_AGP_index.json
 
-![Open the Boards Manager](http://i67.tinypic.com/20j4kn5.jpg)
+![Open the Boards Manager](https://lib.lt/blogpics/20j4kn5.jpg)
 
-![Filter to Contributed boards](http://i63.tinypic.com/1rz2pd.jpg)
+![Filter to Contributed boards](https://lib.lt/blogpics/1rz2pd.jpg)
 
-![Find and install AGP AVR board by Impexeris](http://i67.tinypic.com/2dbw2sp.jpg)
+![Find and install AGP AVR board by Impexeris](https://lib.lt/blogpics/2dbw2sp.jpg)
 
-![Check that board AGP AVR board was installed](http://i64.tinypic.com/33thzj7.jpg)
+![Check that board AGP AVR board was installed](https://lib.lt/blogpics/33thzj7.jpg)
 
-![Find and choose the Arduino/Geiger_PCB_10MHz](http://i65.tinypic.com/mc59i9.jpg)
+![Find and choose the Arduino/Geiger_PCB_10MHz](https://lib.lt/blogpics/mc59i9.jpg)
 
 ##To install the AGP (this 10MHz board) on MAC OS
 
-![Go to Arduino IDE Preferences](http://i67.tinypic.com/e1b1o6.jpg)
+![Go to Arduino IDE Preferences](https://lib.lt/blogpics/e1b1o6.jpg)
 
-![Fill in the link to the Additional Boards Manager URLs field](http://i68.tinypic.com/okbo9f.jpg)
+![Fill in the link to the Additional Boards Manager URLs field](https://lib.lt/blogpics/okbo9f.jpg)
 
 The link to be entered is:
 https://raw.githubusercontent.com/impexeris/Arduino-Geiger-PCB/10MHZATMEGA328SMD/package_impexeris_AGP_index.json
 
-![Open Boards Manager](http://i63.tinypic.com/9hqbr6.jpg)
+![Open Boards Manager](https://lib.lt/blogpics/9hqbr6.jpg)
 
-![Filter to Contributed boards](http://i63.tinypic.com/3480hnr.jpg)
+![Filter to Contributed boards](https://lib.lt/blogpics/3480hnr.jpg)
 
-![Find and install the AVR AGP Boards by Impexeris](http://i64.tinypic.com/5metkz.jpg)
+![Find and install the AVR AGP Boards by Impexeris](https://lib.lt/blogpics/5metkz.jpg)
 
-![Check that AVR AGP Boards by Impexeris have been installed](http://i64.tinypic.com/210y26g.jpg)
+![Check that AVR AGP Boards by Impexeris have been installed](https://lib.lt/blogpics/210y26g.jpg)
 
-![Choose the Arduino/Geiger_PCB_10MHz board](http://i66.tinypic.com/2h88o5f.jpg)
+![Choose the Arduino/Geiger_PCB_10MHz board](https://lib.lt/blogpics/2h88o5f.jpg)
 
 #References
 [1] <http://blog.zakkemble.co.uk/millisecond-tracking-library-for-avr>
