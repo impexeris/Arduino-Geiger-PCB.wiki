@@ -20,9 +20,9 @@ Starting from Arduino IDE v1.6.4 a board manager has been introduced, which make
 
 ##To install the AGP (this 10MHz board) on Windows OS
 
-![Go to File -> Preferences](http://i65.tinypic.com/5ed36b.jpg)
+![Go to File -> Preferences](https://lib.lt/blogpics/5ed36b.png)
 
-![Enter the link to Additional Boards Manager URLs field](http://i63.tinypic.com/fux2mc.jpg)
+![Enter the link to Additional Boards Manager URLs field](https://lib.lt/blogpics/fux2mc.jpg)
 
 The link to be entered is:
 https://raw.githubusercontent.com/impexeris/Arduino-Geiger-PCB/10MHZATMEGA328SMD/package_impexeris_AGP_index.json
