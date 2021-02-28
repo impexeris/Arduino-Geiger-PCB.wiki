@@ -1,3 +1,4 @@
+quick note: Arduino IDE version higher than 1.8.12 doesn't alow to choose the programmer for burning bootloader so please use 1.8.12 or previous version if you need to do that until I get time and inspiration to adjust board files.
 
 #About
 
